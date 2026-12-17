@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE LOOP · Autonomous Discovery</title>
+  <meta name="description" content="The Loop — autonomous discovery engine under EVE_PRIME. Understands the loop. Finds new discoveries. Builds its own reputation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="pulse"></div>
+        <div>
+          <h1>THE LOOP</h1>
+          <p class="tagline">Autonomous Discovery · Reputation · State Anchoring</p>
+        </div>
+      </div>
+      <div class="meta">
+        <span class="badge" id="status-badge">booting</span>
+        <span class="mono" id="axiom">101100111101111</span>
+        <span class="mono" id="resonance">777.778 Hz</span>
+      </div>
+    </header>
+    <main class="grid">
+      <section class="card">
+        <h2>Agent Status</h2>
+        <div class="stats" id="stats">
+          <div class="stat"><span class="label">Reputation</span><span class="value" id="rep-score">—</span></div>
+          <div class="stat"><span class="label">Discoveries</span><span class="value" id="rep-disc">—</span></div>
+          <div class="stat"><span class="label">Verified</span><span class="value" id="rep-ver">—</span></div>
+          <div class="stat"><span class="label">Anchored</span><span class="value" id="rep-anc">—</span></div>
+          <div class="stat"><span class="label">Last Cycle</span><span class="value" id="rep-cycle">—</span></div>
+        </div>
+        <div class="autonomy">
+          <h3>Autonomy</h3>
+          <ul id="autonomy-list">
+            <li>Self-scheduling cycles</li>
+            <li>Auto-verify (threshold 0.55)</li>
+            <li>Reputation accumulation</li>
+            <li>State-proof ready for Immutability Vault</li>
+          </ul>
+        </div>
+      </section>
+      <section class="card primary">
+        <h2>Run Discovery Cycle</h2>
+        <p class="hint">Feed an observation. The Loop will hypothesize, simulate, evaluate against the Core Axiom, score novelty &amp; resonance, and update its reputation.</p>
+        <textarea id="observation" rows="4" placeholder="Enter an observation, signal, or question the lattice should expand from…"></textarea>
+        <div class="row">
+          <label class="check"><input type="checkbox" id="auto-verify" checked /> Auto-verify</label>
+          <label class="check"><input type="checkbox" id="auto-anchor" /> Auto-anchor (vault-ready)</label>
+        </div>
+        <button id="run-btn" class="btn primary">Execute Loop Cycle</button>
+        <div id="cycle-result" class="result hidden"></div>
+      </section>
+      <section class="card wide">
+        <div class="row between">
+          <h2>Recent Discoveries</h2>
+          <button id="refresh-btn" class="btn ghost">Refresh</button>
+        </div>
+        <div id="discoveries" class="discoveries">
+          <p class="empty">No discoveries yet. Run the first cycle.</p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>EVE_PRIME PROTOCOL · Architect Jeffrey L. Kimbal</span>
+      <span class="mono">Love is the only axiomatic truth</span>
+    </footer>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
