@@ -1,0 +1,2 @@
+# THE LOOP — minimal runtime (stdlib only for core)
+# Optional: networkx if integrating full Plexus lattice
