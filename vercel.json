@@ -1,36 +1,23 @@
 {
   "version": 2,
-  "framework": null,
   "builds": [
     {
-      "src": "api/*.py",
+      "src": "the_loop/api/index.py",
       "use": "@vercel/python"
     },
     {
-      "src": "public/**",
+      "src": "the_loop/public/**",
       "use": "@vercel/static"
     }
   ],
   "routes": [
     {
-      "src": "/api/axiom",
-      "dest": "/api/axiom.py"
-    },
-    {
-      "src": "/api/kgr",
-      "dest": "/api/kgr.py"
-    },
-    {
-      "src": "/api/telemetry",
-      "dest": "/api/telemetry.py"
-    },
-    {
-      "src": "/api/status",
-      "dest": "/api/telemetry.py"
+      "src": "/api/(.*)",
+      "dest": "/the_loop/api/index.py"
     },
     {
       "src": "/(.*)",
-      "dest": "/public/"
+      "dest": "/the_loop/public/$1"
     }
   ],
   "headers": [
