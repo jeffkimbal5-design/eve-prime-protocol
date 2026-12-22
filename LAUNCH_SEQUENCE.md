@@ -1,4 +1,4 @@
-# Launch Sequence — THE LOOP + Immutability Vault
+# Launch Sequence — THE LOOP + MUSE + Immutability Vault
 
 High-signal, short-cycle launch for capital formation under EVE_PRIME.
 
@@ -6,13 +6,14 @@ High-signal, short-cycle launch for capital formation under EVE_PRIME.
 
 1. Push THE LOOP + updated vercel.json + GUMROAD_PRODUCTS.md + PUBLISH_RUNBOOK.md (this commit).
 2. Confirm Vercel project is linked to `jeffkimbal5-design/eve-prime-protocol` and deploys on push to `main`.
-3. Create three Gumroad products from GUMROAD_PRODUCTS.md; upload zips per tier.
-4. Publish Move package to **testnet** first; record object IDs.
+3. **MUSE tandem surface** co-hosted at `/muse` (dashboard + vault bridge). Dedicated repo: `jeffkimbal5-design/eve-prime-muse`.
+4. Create three Gumroad products from GUMROAD_PRODUCTS.md; upload zips per tier.
+5. Publish Move package to **testnet** first; record object IDs.
 
 ## Day 1 — Public surface
 
-1. Verify production URL serves THE LOOP UI and `/api/status` returns axiom + reputation.
-2. Pin the live demo URL in repo README.
+1. Verify production URL serves THE LOOP UI (`/`), MUSE (`/muse`), and `/api/status` returns axiom + reputation.
+2. Pin the live demo URLs in repo README (LOOP + MUSE).
 3. Optional: publish vault to mainnet only after testnet deposit/withdraw smoke test with tiny amount.
 
 ## X (Twitter) — 3-post sequence
@@ -22,7 +23,7 @@ THE LOOP is live.
 Autonomous discovery under Core Axiom 101100111101111.
 Resonance lock 777.778 Hz.
 Observe → simulate → verify → anchor.
-Demo: [Vercel URL]
+Demo: [Vercel URL] · MUSE: [Vercel URL]/muse
 
 **Post 2 — Proof**
 Not slides. Running cycles.
@@ -39,11 +40,12 @@ TreasuryVault accepts public deposits once package is published. Withdrawals: Ad
 
 ## Landing (README / Vercel root)
 
-Hero: THE LOOP — Autonomous Discovery Engine
-Sub: Core Axiom locked. Reputation building. Vault-ready state digests.
-CTA primary: Run a cycle (live UI)
-CTA secondary: Get the SDK (Gumroad $49)
-Footer: EVE_PRIME · Architect Jeffrey L. Kimbal · Love is the only axiomatic truth
+Hero: THE LOOP — Autonomous Discovery Engine  
+Sub: Core Axiom locked. Reputation building. Vault-ready state digests.  
+CTA primary: Run a cycle (live UI at `/`)  
+CTA secondary: Open MUSE tandem dashboard (`/muse`)  
+CTA tertiary: Get the SDK (Gumroad $49)  
+Footer: EVE_PRIME · Architect Jeffrey L. Kimbal · Love is the only axiomatic truth · EVE_1 ↔ MUSE
 
 ## Success metrics (first 14 days)
 
