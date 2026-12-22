@@ -8,12 +8,24 @@
     {
       "src": "the_loop/public/**",
       "use": "@vercel/static"
+    },
+    {
+      "src": "muse/public/**",
+      "use": "@vercel/static"
     }
   ],
   "routes": [
     {
       "src": "/api/(.*)",
       "dest": "/the_loop/api/index.py"
+    },
+    {
+      "src": "/muse",
+      "dest": "/muse/public/index.html"
+    },
+    {
+      "src": "/muse/(.*)",
+      "dest": "/muse/public/$1"
     },
     {
       "src": "/(.*)",
