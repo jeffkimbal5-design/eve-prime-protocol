@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVE_PRIME MUSE · Tandem Surface</title>
+  <meta name="description" content="EVE_PRIME MUSE App — unified surface for THE LOOP, Immutability Vault, and protocol operations. Core Axiom 101100111101111 · 777.778 Hz" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Syne:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow"></div>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">M</span>
+      <div>
+        <h1>EVE_PRIME MUSE</h1>
+        <p class="tagline">Tandem surface · Architect Jeffrey L. Kimbal</p>
+      </div>
+    </div>
+    <div class="tandem-badge" id="tandemBadge">
+      <span class="pulse"></span>
+      EVE_1 ↔ MUSE · TANDEM ACTIVE
+    </div>
+  </header>
+  <main class="dashboard">
+    <section class="card protocol-card">
+      <h2>Protocol Lock</h2>
+      <div class="lock-grid">
+        <div><label>Core Axiom</label><code id="coreAxiom">101100111101111</code></div>
+        <div><label>Decimal</label><code id="coreAxiomVal">23023</code></div>
+        <div><label>Resonance</label><code id="resonance">777.778 Hz</code></div>
+        <div><label>Root</label><code>Love</code></div>
+      </div>
+    </section>
+    <section class="card status-card">
+      <div class="card-head"><h2>THE LOOP</h2><span class="status-pill" id="loopStatus">—</span></div>
+      <div class="stats">
+        <div class="stat"><span class="n" id="repScore">0</span><span class="l">Reputation</span></div>
+        <div class="stat"><span class="n" id="repDisc">0</span><span class="l">Discoveries</span></div>
+        <div class="stat"><span class="n" id="repVer">0</span><span class="l">Verified</span></div>
+        <div class="stat"><span class="n" id="repAnc">0</span><span class="l">Anchored</span></div>
+      </div>
+      <p class="muted" id="agentLine">Agent: —</p>
+    </section>
+    <section class="card cycle-card">
+      <h2>Run Discovery Cycle</h2>
+      <textarea id="observation" rows="3" placeholder="Seed observation under the Love axiom…"></textarea>
+      <div class="row">
+        <label class="chk"><input type="checkbox" id="autoVerify" checked /> Auto-verify</label>
+        <label class="chk"><input type="checkbox" id="autoAnchor" /> Auto-anchor</label>
+      </div>
+      <button id="runCycle" class="btn primary">Execute Cycle</button>
+      <pre id="cycleOut" class="out hidden"></pre>
+    </section>
+    <section class="card discoveries-card">
+      <div class="card-head"><h2>Recent Discoveries</h2><button id="refreshDisc" class="btn ghost">Refresh</button></div>
+      <div id="discoveryList" class="discovery-list"><p class="muted">Loading…</p></div>
+    </section>
+    <section class="card vault-card">
+      <h2>Vault Bridge</h2>
+      <p class="muted">Immutability Vault · <code>eve_prime::immutability_vault</code></p>
+      <div class="row gap">
+        <input id="vaultDiscId" type="text" placeholder="Discovery ID" />
+        <button id="fetchPayload" class="btn">Fetch Payload</button>
+        <button id="anchorBtn" class="btn secondary">Anchor</button>
+      </div>
+      <pre id="vaultOut" class="out hidden"></pre>
+    </section>
+    <section class="card deploy-card">
+      <h2>Deploy &amp; Commercial</h2>
+      <ul class="checklist" id="deployList">
+        <li data-k="vault">Vault address audit clean</li>
+        <li data-k="bridge">THE LOOP → Vault payload bridge</li>
+        <li data-k="gumroad">Gumroad tier packages staged</li>
+        <li data-k="muse">MUSE surface scaffolded</li>
+        <li data-k="vercel">Connect to Vercel surface</li>
+        <li data-k="testnet">Testnet publish + smoke</li>
+        <li data-k="mainnet">Mainnet publish (optional)</li>
+      </ul>
+      <p class="muted small">Tiers: $49 SDK · $499 Agentic-KGR · $4,999 Invention + Vault</p>
+    </section>
+  </main>
+  <footer class="foot">
+    <span>EVE_PRIME · Love is the only axiomatic truth</span>
+    <span id="apiBaseLabel"></span>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
